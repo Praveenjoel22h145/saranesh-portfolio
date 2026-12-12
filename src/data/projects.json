@@ -1,0 +1,186 @@
+{
+  "siteConfig": {
+    "formspreeEndpoint": "",
+    "socials": {
+      "behance": "https://www.behance.net/",
+      "linkedin": "https://www.linkedin.com/",
+      "instagram": "https://www.instagram.com/"
+    }
+  },
+  "uiuxProjects": [
+    {
+      "id": "food-ordering-app",
+      "title": "Food Ordering App",
+      "subtitle": "UI/UX Design",
+      "category": "UI/UX Design",
+      "tagline": "",
+      "isPrototype": false,
+      "figmaUrl": "https://www.figma.com/design/CBfHgDLhNyE0nlaLcDoTaP",
+      "prototypeUrl": "",
+      "coverImage": "",
+      "screens": [
+        { "label": "Home & Discovery", "image": "" },
+        { "label": "Dish Details & Cart", "image": "" },
+        { "label": "Checkout & Tracking", "image": "" }
+      ],
+      "mockupVariant": "food",
+      "overview": "A modern, user-friendly food ordering app focused on a smooth, seamless ordering experience.",
+      "featuresTitle": "Key Features",
+      "features": [
+        "Consistent colour palette",
+        "Visual hierarchy",
+        "Intuitive navigation",
+        "Simple & secure payment UI",
+        "Interactive buttons & CTAs",
+        "Clean layout & spacing",
+        "Smooth browse-to-order flow"
+      ],
+      "highlightsTitle": "Design Highlights & Focus",
+      "highlights": [
+        "UI Design",
+        "UX Design",
+        "Colour Theory",
+        "Typography",
+        "User Flow",
+        "Interaction Design"
+      ],
+      "tools": ["Figma"]
+    },
+    {
+      "id": "brew-district",
+      "title": "Brew District",
+      "subtitle": "Coffee Shop Website · UI/UX Design",
+      "category": "UI/UX · Prototype",
+      "tagline": "Your Daily Dose of Coffee Culture.",
+      "isPrototype": true,
+      "figmaUrl": "https://www.figma.com/proto/NULY3lWPvfeg8ifDTREae9",
+      "prototypeUrl": "https://www.figma.com/proto/NULY3lWPvfeg8ifDTREae9",
+      "coverImage": "",
+      "screens": [
+        { "label": "Hero & Brand Story", "image": "" },
+        { "label": "Curated Café Menu", "image": "" },
+        { "label": "Services & Ordering", "image": "" }
+      ],
+      "mockupVariant": "brew",
+      "overview": "A modern, premium coffee shop website with a warm, stylish experience showcasing brand identity, coffee collections, services and café experience.",
+      "featuresTitle": "Website Sections",
+      "features": [
+        "Home",
+        "About Us",
+        "Our Menu (Hot & Cold Coffee, Espresso, Bakery)",
+        "Our Services (Dine-in, Takeaway, Online Ordering)",
+        "Why Choose Us",
+        "Contact Us"
+      ],
+      "highlightsTitle": "Design Highlights & Skills",
+      "highlights": [
+        "Coffee-inspired palette",
+        "Modern typography",
+        "Clean layouts",
+        "Attractive CTAs",
+        "Wireframing",
+        "Prototyping",
+        "Responsive Design"
+      ],
+      "tools": ["Figma"]
+    },
+    {
+      "id": "watchly",
+      "title": "Watchly",
+      "subtitle": "Watch Shopping App · UI/UX Design",
+      "category": "UI/UX Design",
+      "tagline": "",
+      "isPrototype": false,
+      "figmaUrl": "https://www.figma.com/design/MCpoZRAJ9PHjxU0o13pDWQ",
+      "prototypeUrl": "",
+      "coverImage": "",
+      "screens": [
+        { "label": "Featured Timepieces", "image": "" },
+        { "label": "Watch Details & Specs", "image": "" },
+        { "label": "Cart & Order Tracking", "image": "" }
+      ],
+      "mockupVariant": "watchly",
+      "overview": "A modern, stylish watch shopping app for a smooth online shopping experience.",
+      "featuresTitle": "Key Features",
+      "features": [
+        "Home & product listings",
+        "Watch categories & search",
+        "Product details & reviews",
+        "Wishlist & add to cart",
+        "Secure payment & checkout",
+        "Order tracking"
+      ],
+      "highlightsTitle": "Design Highlights & Skills",
+      "highlights": [
+        "Minimal & premium UI",
+        "Typography & colour theory",
+        "User-friendly navigation",
+        "Interactive components",
+        "Wireframing & Prototyping",
+        "E-commerce Design"
+      ],
+      "tools": ["Figma"]
+    },
+    {
+      "id": "fitinity",
+      "title": "Fitinity",
+      "subtitle": "Fitness & Workout App · UI/UX Design",
+      "category": "UI/UX · Prototype",
+      "tagline": "",
+      "isPrototype": true,
+      "figmaUrl": "https://www.figma.com/proto/QTzy84XPWZ0vXXepIpZHQd",
+      "prototypeUrl": "https://www.figma.com/proto/QTzy84XPWZ0vXXepIpZHQd",
+      "coverImage": "",
+      "screens": [
+        { "label": "Profile & Body Metrics", "image": "" },
+        { "label": "Personalized Plans", "image": "" },
+        { "label": "Daily Progress Tracker", "image": "" }
+      ],
+      "mockupVariant": "fitinity",
+      "overview": "A modern fitness app that helps users reach their fitness goals through personalized workout plans and progress tracking.",
+      "featuresTitle": "Key Features",
+      "features": [
+        "Login & sign up",
+        "User profile setup",
+        "Height & weight tracking",
+        "Beginner, intermediate & advanced workouts",
+        "Personalized fitness plans",
+        "Daily workout tracking",
+        "Progress monitoring"
+      ],
+      "highlightsTitle": "Design Highlights & Skills",
+      "highlights": [
+        "Clean & modern UI",
+        "User-friendly navigation",
+        "Typography & colour theory",
+        "Interactive buttons & components",
+        "Wireframing & Prototyping",
+        "Mobile App Design"
+      ],
+      "tools": ["Figma"]
+    }
+  ],
+  "graphics": [
+    {
+      "id": "graphic-01",
+      "src": "/graphics/graphic-01.webp",
+      "alt": "Graphic design poster 01",
+      "width": 736,
+      "height": 1041
+    },
+    {
+      "id": "graphic-02",
+      "src": "/graphics/graphic-02.webp",
+      "alt": "Graphic design poster 02",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "id": "graphic-03",
+      "src": "/graphics/graphic-03.webp",
+      "alt": "Graphic design poster 03",
+      "width": 1200,
+      "height": 1680
+    }
+  ]
+}
